@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Models / cache
+*.bin
+*.pt
+models/
+cache/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
